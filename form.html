@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cafe ordering form</title>
+    <link rel="stylesheet" href="cafe.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style>
+        #veg_options,#non_veg_options{
+            display:none;
+        }
+        #veg:checked ~ #veg_options{
+            display: block;
+        }
+        #non_veg:checked ~ #non_veg_options{
+            display: block;
+        }
+        form{
+            border: 2px solid rgb(232, 132, 102);
+            width: max-content;
+            margin:auto;
+            padding:10px;
+        }
+            
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <img src="logo cafe.png" alt="logo" id="logo"> 
+<a href="index.html">home</a>
+<a href="vidio.html">food we serve</a>
+<a href="audio.html">our vibe!</a>
+<a href="form.html">contact us</a>
+    </nav>
+    <h2>Filling this form can fill your tummy!</h2>
+    <form action="">
+        <label for="Name">please enter your name</label>
+        <input type="text" id="Name" >
+        <br>
+        <label for="phone number">please enter your phone number</label>
+        <input type="phone"id="phone number">
+        <br>
+        <label for="email">please enter your email</label>
+        <input type="email"id="email">
+        <br>
+        <label for="adress">please type your adress</label>
+        <textarea name="adress" id="adress"></textarea>
+        <br>
+        <label for="birthday">please fill this out to get a free meal on your birthday</label>
+        <input type="date"id="birthday">
+        <br>
+        <label for="type of eating">chose one dot</label>
+        
+        <input type="radio"id="veg" name ="food type">
+        <label for="veg">veg</label>
+        <input type="radio"id="non_veg"name="food type">
+        <label for="non veg">non veg</label>
+        <div id="veg_options">
+            <input type="checkbox"id="pancakes"name="food">
+            <label for="pancakes">pancakes</label>
+            <input type="checkbox"id="avacado toast"name="food">
+            <label for="avacado toast">avacado toast</label>
+            <input type="checkbox"id="yogurt parfait"name="food">
+            <label for="yogurt parfait">yogurt parfait</label>
+        </div>
+        <div id="non_veg_options">
+            <input type="checkbox"id="scrambeld eggs"name="food">
+            <label for="scrambeld eggs">scrambeld eggs</label>
+            <input type="checkbox"id="bacon"name="food">
+            <label for="bacon">bacon</label>
+            <input type="checkbox"id="fish"name="food">
+            <label for="fish">fish</label>
+
+        </div>
+        <br>
+        <button>submit</button>
+    </form>
+    <a href="cafe.html">back!</a>
+
+    
+</body>
+</html>
